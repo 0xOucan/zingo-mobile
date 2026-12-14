@@ -18,6 +18,20 @@ signatures. Zingo builds the PCZT, proves it and broadcasts the transaction.
 The branch is offered to the Zingo team for review. It is a fork, and Zingo
 Labs has not released it.
 
+### NU8 on testnet (the `leekwallet-nu8` branch)
+
+`leekwallet-nu8` has the same app code as `leekwallet-qr`. The NU8 support
+comes from what it is built with:
+
+- [0xOucan/zingolib `leekwallet-nu8`](https://github.com/0xOucan/zingolib/tree/leekwallet-nu8)
+  instead of `leekwallet-signer`. It adds two commits to Dorian's PR, so there
+  the PR is not "used unmodified" as described below.
+- the LeekWallet SDK from `leekwallet-zcash` main at `ba18991` or later.
+
+Follow the build steps below with those two, and name the Binding Layer
+version `8.0.0-leek-nu8-78d9543f6`. The board needs firmware with NU8 too. This
+is a testnet build; no NU8 transaction has been signed on a board with it yet.
+
 ### Whose code
 
 The external-signer wallet and the PCZT steps are Zingo Labs' work: Dorian's
