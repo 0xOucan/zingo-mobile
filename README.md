@@ -31,8 +31,10 @@ support, on testnet (block 4,726,000) and mainnet (block 3,685,000, about
 
 Follow the build steps below with those two, and name the Binding Layer
 version `8.0.0-leek-nu8-68cf911a5`. The board needs firmware with NU8 too.
-Not audited: small amounts only. No NU8 transaction has been signed on a board
-with it yet.
+Not audited: small amounts only. The first NU8 send signed on a board is from the
+testnet build (`leekwallet-nu8`, same signing code), 2026-12-14:
+`91e44bf050e47057c9d4cb70df39ae644acdd05b201c9f0dda4f802a0bb0a604`. Not yet tested on
+mainnet.
 
 ### Whose code
 
